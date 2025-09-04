@@ -6,5 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'aniket\\CliUX\\' => array($baseDir . '/src'),
+    'Aniket\\CliUX\\' => array($baseDir . '/src'),
 );
