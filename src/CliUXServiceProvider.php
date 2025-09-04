@@ -8,13 +8,13 @@ class CliUXServiceProvider extends ServiceProvider
 {
     public function register()
     {
-        $this->app->singleton('cliux', function () {
-            return new CliUX;
+        $this->app->singleton('cliux', function ($app) {
+            return new CliUXManager(); // ← create this class to handle logic
         });
     }
 
     public function boot()
     {
-        // Nothing yet, can publish config later
+        //
     }
 }
